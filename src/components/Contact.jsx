@@ -21,7 +21,7 @@ export default function Contact() {
             Tell us where your heart wants to go. A personal travel designer will reply within 24 hours.
           </p>
           <ul className="mt-8 space-y-3 text-sm text-white/80">
-            <li>✉ hello@wanderluxe.com</li>
+            <li>✉ hello@travelwithdd.com</li>
             <li>☎ +91 98765 43210</li>
             <li>⌂ Ahmedabad · Mumbai · Dubai</li>
           </ul>

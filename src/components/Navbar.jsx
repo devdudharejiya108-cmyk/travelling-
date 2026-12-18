@@ -29,7 +29,7 @@ export default function Navbar() {
     >
       <div className="container-x flex h-20 items-center justify-between">
         <a href="#home" className={`font-serif text-2xl font-semibold ${solid ? "text-navy" : "text-white"}`}>
-          Wander<span className="text-gold">luxe</span>
+          travel <span className="text-gold">with DD</span>
         </a>
 
         <nav className="hidden items-center gap-9 lg:flex">

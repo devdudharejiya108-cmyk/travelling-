@@ -3,20 +3,44 @@ const img = (id, w = 1600) =>
 
 export const heroSlides = [
   {
-    image: img("photo-1507525428034-b723cf961d3e", 2400),
-    place: "Maldives",
-    line: "Where the horizon turns to gold",
+    image: img("photo-1528360983277-13d401cdc186", 2400),
+    place: "Kyoto at Dusk",
+    country: "Japan",
+    text: "Ancient streets, lantern light and a slower rhythm — experience the timeless heart of Japan.",
   },
   {
-    image: img("photo-1502602898657-3e91760cbb34", 2400),
-    place: "Paris, France",
-    line: "Timeless elegance, reimagined",
+    image: img("photo-1570077188670-e3a8d69ac5ff", 2400),
+    place: "Santorini Blue Hour",
+    country: "Greece",
+    text: "Whitewashed villages above a glowing caldera, made for long and unhurried evenings.",
   },
   {
     image: img("photo-1506905925346-21bda4d32df4", 2400),
-    place: "Swiss Alps",
-    line: "Silence above the clouds",
+    place: "Swiss Alps Sunrise",
+    country: "Switzerland",
+    text: "Silent peaks, crisp air and first light spilling across the highest ridges.",
   },
+  {
+    image: img("photo-1507525428034-b723cf961d3e", 2400),
+    place: "Maldives Lagoon",
+    country: "Maldives",
+    text: "Glass-clear water, private villas and a horizon that turns to gold at sunset.",
+  },
+];
+
+// Paste a YouTube embed link here (e.g. "https://www.youtube.com/embed/VIDEO_ID") for the Watch Film button
+export const heroFilm = "";
+
+export const heroStats = [
+  { value: 85, label: "Countries" },
+  { value: 1200, label: "Journeys", suffix: "+" },
+  { value: 4.9, label: "Rating", decimals: 1 },
+];
+
+export const heroFeatures = [
+  { icon: "culture", title: "Culture", text: "Heritage, art and living local traditions." },
+  { icon: "nature", title: "Nature", text: "Mountains, oceans and wild escapes." },
+  { icon: "wellness", title: "Wellness", text: "Spas, fine food and a slower pace." },
 ];
 
 export const destinations = [

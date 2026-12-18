@@ -6,7 +6,7 @@ export default function SearchBar() {
   const [tab, setTab] = useState("Packages");
 
   return (
-    <div className="container-x relative z-20 -mt-16">
+    <div className="container-x relative z-20 mt-12">
       <div className="rounded-3xl bg-white p-5 shadow-luxe sm:p-7">
         <div className="mb-5 flex gap-2">
           {tabs.map((t) => (

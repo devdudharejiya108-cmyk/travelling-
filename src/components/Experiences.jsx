@@ -6,7 +6,7 @@ export default function Experiences() {
     <section id="experiences" className="bg-navy py-24 text-white sm:py-32">
       <div className="container-x">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="eyebrow !text-gold-light">The Wanderluxe Way</p>
+          <p className="eyebrow !text-gold-light">The travel with DD Way</p>
           <h2 className="heading mt-4 !text-white">Travel, elevated in every detail</h2>
         </Reveal>
 

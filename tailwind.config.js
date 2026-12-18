@@ -19,6 +19,14 @@ export default {
         soft: "0 10px 30px -10px rgba(15,42,67,0.18)",
       },
       keyframes: {
+        fadeup: {
+          "0%": { opacity: "0", transform: "translateY(26px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
+        progress: {
+          "0%": { width: "0%" },
+          "100%": { width: "100%" },
+        },
         float: {
           "0%,100%": { transform: "translateY(0)" },
           "50%": { transform: "translateY(-12px)" },
@@ -33,6 +41,8 @@ export default {
         },
       },
       animation: {
+        fadeup: "fadeup 0.9s ease-out both",
+        progress: "progress 6.5s linear forwards",
         float: "float 6s ease-in-out infinite",
         slowzoom: "slowzoom 18s ease-in-out infinite alternate",
         marquee: "marquee 35s linear infinite",
